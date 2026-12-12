@@ -3523,7 +3523,9 @@
     },
     {
       "aap": {
-        "images": [],
+        "images": [
+          "ee-29"
+        ],
         "images_checked": true,
         "product": [
           {
@@ -3576,7 +3578,8 @@
     {
       "aap": {
         "images": [
-          "controller"
+          "controller",
+          "ee-29"
         ],
         "images_checked": true,
         "product": [],
@@ -3623,6 +3626,46 @@
     }
   ],
   "image_findings": [
+    {
+      "aap_tracked": false,
+      "bulletins": [
+        "RHSB-2026-012"
+      ],
+      "cve": "CVE-2026-114406",
+      "cvss3": 6.8,
+      "images": [
+        "ee-29"
+      ],
+      "packages": [
+        "ca-certificates"
+      ],
+      "public_date": "2026-10-20",
+      "rhel_advisories": [
+        "RHSA-2026:88550"
+      ],
+      "severity": "Critical",
+      "summary": "ca-certificates: Distrust eMudhra intermediate CA certificates due to security concerns"
+    },
+    {
+      "aap_tracked": true,
+      "bulletins": [
+        "RHSB-2026-015"
+      ],
+      "cve": "CVE-2026-111497",
+      "cvss3": 8.1,
+      "images": [
+        "ee-29"
+      ],
+      "packages": [
+        "brotli"
+      ],
+      "public_date": "2026-10-22",
+      "rhel_advisories": [
+        "RHSA-2026:90501"
+      ],
+      "severity": "Important",
+      "summary": "brotli: Out-of-Bounds Write in Google Brotli Decoder"
+    },
     {
       "aap_tracked": false,
       "bulletins": [
@@ -3791,10 +3834,10 @@
     {
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-29-rhel8/63a3322ccdc6fa07ca9d7527",
       "counts": {
-        "Critical": 0,
-        "Important": 2,
-        "Low": 0,
-        "Moderate": 4
+        "Critical": 1,
+        "Important": 58,
+        "Low": 17,
+        "Moderate": 132
       },
       "created": "2025-08-20",
       "name": "ee-29",
@@ -3906,7 +3949,7 @@
       "tag": "2.4"
     }
   ],
-  "last_updated": "2026-12-12T00:26:57Z",
+  "last_updated": "2026-12-12T23:03:21Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",

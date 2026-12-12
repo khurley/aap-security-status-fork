@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 12, 2026 at 00:26 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 12, 2026 at 23:03 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -14,7 +14,7 @@
 | [Fixes released](#fixes-released) (last 30 days) | **1** advisories |
 | [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **19** |
 | [All open CVEs](open-cves.md) (published in the last 730 days) | **143** |
-| [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **0** |
+| [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **1** |
 
 Qualifying CVEs are Red Hat Critical or Important severity, or CVSS 8.0 and above.
 
@@ -22,11 +22,12 @@ Qualifying CVEs are Red Hat Critical or Important severity, or CVSS 8.0 and abov
 
 [Red Hat Security Bulletins](https://access.redhat.com/security/vulnerabilities) from the last 90 days. Bulletins list the products that own the affected packages, so a RHEL package inside AAP images usually appears as RHEL only. The AAP 2.4 lines below come from Red Hat's CVE data and Container Catalog.
 
-- [RHSB-2026-012](https://access.redhat.com/security/vulnerabilities/RHSB-2026-012) **Critical** · 2026-10-20 · Ongoing: Certificate compromise - eMudhra (4 CVEs)
-    - Latest AAP 2.4 images that contain affected packages: controller. See [inherited CVEs](#inherited-from-rhel-packages-in-current-images) for the RHEL fix.
-    - RHEL is affected: update the RHEL hosts AAP runs on.
 - [RHSB-2026-015](https://access.redhat.com/security/vulnerabilities/RHSB-2026-015) **Important** · 2026-10-22 · Ongoing: Out-of-Bounds Write - Google Brotli Decoder ("node2shell") (1 CVE)
     - AAP 2.4 packages, [CVE-2026-111497](https://access.redhat.com/security/cve/CVE-2026-111497): fixed in [RHSA-2026:93065](https://access.redhat.com/errata/RHSA-2026:93065)
+    - Latest AAP 2.4 images that contain affected packages: ee-29. See [inherited CVEs](#inherited-from-rhel-packages-in-current-images) for the RHEL fix.
+    - RHEL is affected: update the RHEL hosts AAP runs on.
+- [RHSB-2026-012](https://access.redhat.com/security/vulnerabilities/RHSB-2026-012) **Critical** · 2026-10-20 · Ongoing: Certificate compromise - eMudhra (4 CVEs)
+    - Latest AAP 2.4 images that contain affected packages: controller, ee-29. See [inherited CVEs](#inherited-from-rhel-packages-in-current-images) for the RHEL fix.
     - RHEL is affected: update the RHEL hosts AAP runs on.
 
 <details><summary>9 other bulletins where no AAP 2.4 packages or latest images were found affected</summary>
@@ -85,6 +86,8 @@ CVEs that the [Red Hat Container Catalog](https://catalog.redhat.com/) reports f
 
 | CVE | Severity | Package | Bulletin | RHEL fix | Images |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| [CVE-2026-114406](https://access.redhat.com/security/cve/CVE-2026-114406) | Critical | ca-certificates | [RHSB-2026-012](https://access.redhat.com/security/vulnerabilities/RHSB-2026-012) | [RHSA-2026:88550](https://access.redhat.com/errata/RHSA-2026:88550) | ee-29 |
+| [CVE-2026-111497](https://access.redhat.com/security/cve/CVE-2026-111497) | Important | brotli | [RHSB-2026-015](https://access.redhat.com/security/vulnerabilities/RHSB-2026-015) | [RHSA-2026:90501](https://access.redhat.com/errata/RHSA-2026:90501) | ee-29 |
 | [CVE-2026-111943](https://access.redhat.com/security/cve/CVE-2026-111943) | Important | git-lfs | [RHSB-2026-012](https://access.redhat.com/security/vulnerabilities/RHSB-2026-012) | [RHSA-2026:105916](https://access.redhat.com/errata/RHSA-2026:105916) | controller |
 
 ### Current images
@@ -104,7 +107,7 @@ The latest `amd64` image in each `ansible-automation-platform-24/*` repository, 
 | [de-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/de-supported-rhel9/6449642e3993031ccdf4cf19) | `1.0` | 2026-12-01 | 0 | 0 | 0 | 0 |
 | [eda-controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/eda-controller-rhel8/642357ed8ba3444eae19510b) | `1.0` | 2026-12-01 | 0 | 19 | 11 | 1 |
 | [eda-controller-ui](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/eda-controller-ui-rhel8/64235800e570e497dde90044) | `1.0` | 2026-12-01 | 0 | 20 | 17 | 1 |
-| [ee-29](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-29-rhel8/63a3322ccdc6fa07ca9d7527) | `1.0` | 2025-08-20 | 0 | 2 | 4 | 0 |
+| [ee-29](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-29-rhel8/63a3322ccdc6fa07ca9d7527) | `1.0` | 2025-08-20 | 1 | 58 | 132 | 17 |
 | [ee-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-minimal-rhel8/63a3338544b6f291781716c7) | `2.0` | 2026-11-20 | 0 | 20 | 27 | 4 |
 | [ee-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-minimal-rhel9/643d4c13fae71880450b6108) | `2.0` | 2026-11-20 | 0 | 32 | 72 | 9 |
 | [ee-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-supported-rhel8/63a333ce183540f5962ae01d) | `2.0` | 2026-11-20 | 0 | 0 | 0 | 0 |

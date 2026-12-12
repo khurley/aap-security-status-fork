@@ -5008,9 +5008,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/lightspeed-chatbot-rhel8/67eefd8c315ebed53e80cd2d",
       "counts": {
         "Critical": 1,
-        "Important": 59,
+        "Important": 60,
         "Low": 12,
-        "Moderate": 110
+        "Moderate": 111
       },
       "created": "2026-03-31",
       "name": "lightspeed-chatbot",
@@ -5057,7 +5057,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-12T00:26:57Z",
+  "last_updated": "2026-12-12T23:03:21Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",

@@ -3,12 +3,12 @@
 
 [← AAP 2.6 security status](README.md) · [All versions](../../README.md) · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 12, 2026 at 00:26 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 15, 2026 at 03:32 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/).
 
-**220** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.6: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
+**221** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.6: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
 
 This list comes from Red Hat's CVE data for AAP. CVEs in RHEL packages inside AAP images are usually filed under RHEL instead; see [inherited CVEs in current images](README.md#inherited-from-rhel-packages-in-current-images).
 
@@ -17,7 +17,7 @@ This list comes from Red Hat's CVE data for AAP. CVEs in RHEL packages inside AA
 | [Affected](#affected) | 142 | Red Hat lists the AAP 2.6 package or image as affected. A fix is expected. |
 | [Under investigation](#under-investigation) | 4 | Red Hat is still assessing how it affects AAP 2.6. |
 | [Fix deferred](#fix-deferred) | 3 | Affected, but no fix is currently planned. Red Hat may still fix it later. |
-| [Version not specified](#version-not-specified) | 71 | RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They appear on every version's page. |
+| [Version not specified](#version-not-specified) | 72 | RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They appear on every version's page. |
 
 ## Affected
 
@@ -238,6 +238,7 @@ RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They a
 | [CVE-2026-140002](https://access.redhat.com/security/cve/CVE-2026-140002) | Important | 7.5 | 2026-11-30 | websocket-driver: Denial of Service via memory exhaustion on closed connections | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-140003](https://access.redhat.com/security/cve/CVE-2026-140003) | Important | 7.5 | 2026-11-30 | websocket-driver: Denial of Service via improper WebSocket handshake key parsing | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-140005](https://access.redhat.com/security/cve/CVE-2026-140005) | Important | 7.5 | 2026-11-30 | websocket-driver: Denial of Service via improper pong payload handling | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
+| [CVE-2026-151515](https://access.redhat.com/security/cve/CVE-2026-151515) | Important | 7.5 | 2026-12-14 | axios: Denial of service via large numeric array indices in FormData JSON conversion | automation-controller, automation-dashboard, automation-gateway, automation-hub, automation-platform-ui, python-galaxy-ng, python3.11-galaxy-ng, python3.12-galaxy-ng, python3x-galaxy-ng (Under investigation) |
 | [CVE-2026-25639](https://access.redhat.com/security/cve/CVE-2026-25639) | Important | 7.5 | 2026-02-09 | axios: Axios affected by Denial of Service via __proto__ Key in mergeConfig | automation-dashboard (Affected) |
 | [CVE-2026-29074](https://access.redhat.com/security/cve/CVE-2026-29074) | Important | 7.5 | 2026-03-06 | svgo: Denial of Service via XML entity expansion | aoc-azure-aap-installer (Affected) |
 | [CVE-2026-32141](https://access.redhat.com/security/cve/CVE-2026-32141) | Important | 7.5 | 2026-03-12 | flatted: Unbounded recursion DoS in parse() revive phase | aoc-azure-aap-installer (Affected) |

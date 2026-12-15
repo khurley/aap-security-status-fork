@@ -2199,6 +2199,26 @@
       "unversioned_open": []
     },
     {
+      "cve": "CVE-2026-111182",
+      "cvss3": 7.4,
+      "fixes": [],
+      "open": [
+        {
+          "package": "lightspeed",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Fix deferred"
+        }
+      ],
+      "public_date": "2026-12-10",
+      "severity": "Important",
+      "status": "Fix deferred",
+      "summary": "orjson: Access control bypass via JSON key cache poisoning",
+      "unversioned_open": []
+    },
+    {
       "cve": "CVE-2026-115908",
       "cvss3": 7.4,
       "fixes": [],
@@ -3557,6 +3577,54 @@
       ]
     },
     {
+      "cve": "CVE-2026-151515",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-14",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "axios: Denial of service via large numeric array indices in FormData JSON conversion",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-dashboard",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-hub",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Under investigation"
+        },
+        {
+          "package": "python-galaxy-ng",
+          "state": "Under investigation"
+        },
+        {
+          "package": "python3.11-galaxy-ng",
+          "state": "Under investigation"
+        },
+        {
+          "package": "python3.12-galaxy-ng",
+          "state": "Under investigation"
+        },
+        {
+          "package": "python3x-galaxy-ng",
+          "state": "Under investigation"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-25639",
       "cvss3": 7.5,
       "fixes": [
@@ -4647,7 +4715,6 @@
     {
       "aap": {
         "images": [
-          "controller",
           "lightspeed-chatbot"
         ],
         "images_checked": true,
@@ -4734,26 +4801,6 @@
       ],
       "severity": "Important",
       "summary": "brotli: Out-of-Bounds Write in Google Brotli Decoder"
-    },
-    {
-      "aap_tracked": false,
-      "bulletins": [
-        "RHSB-2026-012"
-      ],
-      "cve": "CVE-2026-111943",
-      "cvss3": 6.8,
-      "images": [
-        "controller"
-      ],
-      "packages": [
-        "git-lfs"
-      ],
-      "public_date": "2026-10-20",
-      "rhel_advisories": [
-        "RHSA-2026:105916"
-      ],
-      "severity": "Important",
-      "summary": "crypto/x509: Man-in-the-middle attacks via untrusted intermediate certificates"
     }
   ],
   "images": [
@@ -4765,7 +4812,7 @@
         "Low": 0,
         "Moderate": 0
       },
-      "created": "2026-11-20",
+      "created": "2026-12-14",
       "name": "ansible-python-base",
       "repository": "ansible-automation-platform-25/ansible-python-base-rhel8",
       "tag": "1.0.0"
@@ -4778,7 +4825,7 @@
         "Low": 0,
         "Moderate": 0
       },
-      "created": "2026-11-20",
+      "created": "2026-12-14",
       "name": "ansible-python-base",
       "repository": "ansible-automation-platform-25/ansible-python-base-rhel9",
       "tag": "1.0.0"
@@ -4791,7 +4838,7 @@
         "Low": 0,
         "Moderate": 0
       },
-      "created": "2026-11-20",
+      "created": "2026-12-14",
       "name": "ansible-python-toolkit",
       "repository": "ansible-automation-platform-25/ansible-python-toolkit-rhel8",
       "tag": "1.0.0"
@@ -4804,7 +4851,7 @@
         "Low": 0,
         "Moderate": 0
       },
-      "created": "2026-11-20",
+      "created": "2026-12-14",
       "name": "ansible-python-toolkit",
       "repository": "ansible-automation-platform-25/ansible-python-toolkit-rhel9",
       "tag": "1.0.0"
@@ -4813,11 +4860,11 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/controller-rhel8/650a5670acdb2bef1d5d3a1b",
       "counts": {
         "Critical": 0,
-        "Important": 36,
-        "Low": 1,
-        "Moderate": 8
+        "Important": 0,
+        "Low": 0,
+        "Moderate": 0
       },
-      "created": "2026-12-01",
+      "created": "2026-12-14",
       "name": "controller",
       "repository": "ansible-automation-platform-25/controller-rhel8",
       "tag": "4.6"
@@ -4826,11 +4873,11 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-minimal-rhel8/650a5671acdb2bef1d5d3a3b",
       "counts": {
         "Critical": 0,
-        "Important": 20,
-        "Low": 1,
-        "Moderate": 12
+        "Important": 0,
+        "Low": 0,
+        "Moderate": 0
       },
-      "created": "2026-12-01",
+      "created": "2026-12-14",
       "name": "de-minimal",
       "repository": "ansible-automation-platform-25/de-minimal-rhel8",
       "tag": "1.1"
@@ -4839,11 +4886,11 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-minimal-rhel9/650a5672a370728c710acaab",
       "counts": {
         "Critical": 0,
-        "Important": 10,
+        "Important": 0,
         "Low": 4,
-        "Moderate": 24
+        "Moderate": 11
       },
-      "created": "2026-12-01",
+      "created": "2026-12-14",
       "name": "de-minimal",
       "repository": "ansible-automation-platform-25/de-minimal-rhel9",
       "tag": "1.1"
@@ -4852,11 +4899,11 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-supported-rhel8/650a5673404cc95b7471f128",
       "counts": {
         "Critical": 0,
-        "Important": 20,
-        "Low": 1,
-        "Moderate": 12
+        "Important": 0,
+        "Low": 0,
+        "Moderate": 0
       },
-      "created": "2026-12-01",
+      "created": "2026-12-14",
       "name": "de-supported",
       "repository": "ansible-automation-platform-25/de-supported-rhel8",
       "tag": "1.1"
@@ -4865,11 +4912,11 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-supported-rhel9/650a5674ad524b664b693729",
       "counts": {
         "Critical": 0,
-        "Important": 10,
+        "Important": 0,
         "Low": 4,
-        "Moderate": 24
+        "Moderate": 11
       },
-      "created": "2026-12-01",
+      "created": "2026-12-14",
       "name": "de-supported",
       "repository": "ansible-automation-platform-25/de-supported-rhel9",
       "tag": "1.1"
@@ -4878,11 +4925,11 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/eda-controller-rhel8/650a56769f16fe13e6c1d254",
       "counts": {
         "Critical": 0,
-        "Important": 26,
-        "Low": 4,
-        "Moderate": 33
+        "Important": 0,
+        "Low": 0,
+        "Moderate": 0
       },
-      "created": "2026-11-20",
+      "created": "2026-12-14",
       "name": "eda-controller",
       "repository": "ansible-automation-platform-25/eda-controller-rhel8",
       "tag": "1.1.23"
@@ -4891,11 +4938,11 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/eda-controller-ui-rhel8/650a5677263d8f17a6eed92c",
       "counts": {
         "Critical": 0,
-        "Important": 20,
-        "Low": 1,
-        "Moderate": 17
+        "Important": 1,
+        "Low": 0,
+        "Moderate": 1
       },
-      "created": "2026-12-01",
+      "created": "2026-12-14",
       "name": "eda-controller-ui",
       "repository": "ansible-automation-platform-25/eda-controller-ui-rhel8",
       "tag": "1.1.23"
@@ -4904,11 +4951,11 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ee-minimal-rhel8/650a567e04a8acbe9995c67e",
       "counts": {
         "Critical": 0,
-        "Important": 20,
-        "Low": 4,
-        "Moderate": 27
+        "Important": 0,
+        "Low": 0,
+        "Moderate": 0
       },
-      "created": "2026-11-20",
+      "created": "2026-12-14",
       "name": "ee-minimal",
       "repository": "ansible-automation-platform-25/ee-minimal-rhel8",
       "tag": "2.0"
@@ -4917,11 +4964,11 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ee-minimal-rhel9/650a567e82adff7ec49ffba5",
       "counts": {
         "Critical": 0,
-        "Important": 30,
-        "Low": 9,
-        "Moderate": 65
+        "Important": 0,
+        "Low": 4,
+        "Moderate": 11
       },
-      "created": "2026-11-20",
+      "created": "2026-12-14",
       "name": "ee-minimal",
       "repository": "ansible-automation-platform-25/ee-minimal-rhel9",
       "tag": "2.0"
@@ -4934,7 +4981,7 @@
         "Low": 0,
         "Moderate": 0
       },
-      "created": "2026-11-25",
+      "created": "2026-12-14",
       "name": "ee-supported",
       "repository": "ansible-automation-platform-25/ee-supported-rhel8",
       "tag": "2.0"
@@ -4947,7 +4994,7 @@
         "Low": 0,
         "Moderate": 0
       },
-      "created": "2026-11-20",
+      "created": "2026-12-14",
       "name": "ee-supported",
       "repository": "ansible-automation-platform-25/ee-supported-rhel9",
       "tag": "2.0"
@@ -4956,11 +5003,11 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/gateway-proxy-rhel8/65fb2c7e00cb07a40c3a3b92",
       "counts": {
         "Critical": 0,
-        "Important": 18,
-        "Low": 3,
-        "Moderate": 21
+        "Important": 0,
+        "Low": 0,
+        "Moderate": 0
       },
-      "created": "2026-11-20",
+      "created": "2026-12-14",
       "name": "gateway-proxy",
       "repository": "ansible-automation-platform-25/gateway-proxy-rhel8",
       "tag": "2.5"
@@ -4969,11 +5016,11 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/gateway-rhel8/65fb13bee8487e084d4a543d",
       "counts": {
         "Critical": 0,
-        "Important": 47,
-        "Low": 1,
-        "Moderate": 12
+        "Important": 0,
+        "Low": 0,
+        "Moderate": 0
       },
-      "created": "2026-12-01",
+      "created": "2026-12-14",
       "name": "gateway",
       "repository": "ansible-automation-platform-25/gateway-rhel8",
       "tag": "2.5"
@@ -4982,11 +5029,11 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/hub-rhel8/650a5678404cc95b7471f18d",
       "counts": {
         "Critical": 0,
-        "Important": 28,
-        "Low": 4,
-        "Moderate": 33
+        "Important": 1,
+        "Low": 0,
+        "Moderate": 2
       },
-      "created": "2026-11-20",
+      "created": "2026-12-14",
       "name": "hub",
       "repository": "ansible-automation-platform-25/hub-rhel8",
       "tag": "4.10"
@@ -4995,11 +5042,11 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/hub-web-rhel8/650a56799f16fe13e6c1d279",
       "counts": {
         "Critical": 0,
-        "Important": 20,
-        "Low": 1,
-        "Moderate": 17
+        "Important": 1,
+        "Low": 0,
+        "Moderate": 2
       },
-      "created": "2026-12-01",
+      "created": "2026-12-14",
       "name": "hub-web",
       "repository": "ansible-automation-platform-25/hub-web-rhel8",
       "tag": "4.10"
@@ -5021,11 +5068,11 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/lightspeed-rhel8/6605905de7ac62d9c5ab01f2",
       "counts": {
         "Critical": 0,
-        "Important": 16,
+        "Important": 0,
         "Low": 0,
-        "Moderate": 9
+        "Moderate": 0
       },
-      "created": "2026-12-01",
+      "created": "2026-12-14",
       "name": "lightspeed",
       "repository": "ansible-automation-platform-25/lightspeed-rhel8",
       "tag": "2.5"
@@ -5038,7 +5085,7 @@
         "Low": 0,
         "Moderate": 0
       },
-      "created": "2026-11-20",
+      "created": "2026-12-14",
       "name": "platform-resource-runner",
       "repository": "ansible-automation-platform-25/platform-resource-runner-rhel8",
       "tag": "2.5"
@@ -5047,17 +5094,17 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/receptor-rhel8/657889e2a497a24b219fdb7d",
       "counts": {
         "Critical": 0,
-        "Important": 23,
-        "Low": 3,
-        "Moderate": 30
+        "Important": 1,
+        "Low": 0,
+        "Moderate": 2
       },
-      "created": "2026-11-20",
+      "created": "2026-12-14",
       "name": "receptor",
       "repository": "ansible-automation-platform-25/receptor-rhel8",
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-12T23:03:21Z",
+  "last_updated": "2026-12-15T03:32:47Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",
@@ -5190,20 +5237,6 @@
           "state": "Fix deferred"
         }
       ]
-    },
-    {
-      "cve": "CVE-2026-126297",
-      "cvss3": 7.5,
-      "open": [
-        {
-          "package": "lightspeed-chatbot",
-          "state": "Fix deferred"
-        }
-      ],
-      "public_date": "2026-11-13",
-      "severity": "Important",
-      "summary": "nltk: Denial of Service via nested span rescans in ConllCorpusReader",
-      "unversioned_open": []
     },
     {
       "cve": "CVE-2026-133245",
@@ -5462,6 +5495,52 @@
       ]
     },
     {
+      "cve": "CVE-2026-151515",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-14",
+      "severity": "Important",
+      "summary": "axios: Denial of service via large numeric array indices in FormData JSON conversion",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-dashboard",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-hub",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Under investigation"
+        },
+        {
+          "package": "python-galaxy-ng",
+          "state": "Under investigation"
+        },
+        {
+          "package": "python3.11-galaxy-ng",
+          "state": "Under investigation"
+        },
+        {
+          "package": "python3.12-galaxy-ng",
+          "state": "Under investigation"
+        },
+        {
+          "package": "python3x-galaxy-ng",
+          "state": "Under investigation"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-62980",
       "cvss3": 7.5,
       "open": [],
@@ -5504,6 +5583,24 @@
           "state": "Affected"
         }
       ]
+    },
+    {
+      "cve": "CVE-2026-111182",
+      "cvss3": 7.4,
+      "open": [
+        {
+          "package": "lightspeed",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Fix deferred"
+        }
+      ],
+      "public_date": "2026-12-10",
+      "severity": "Important",
+      "summary": "orjson: Access control bypass via JSON key cache poisoning",
+      "unversioned_open": []
     },
     {
       "cve": "CVE-2026-139849",

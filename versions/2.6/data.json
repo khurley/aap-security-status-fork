@@ -6423,6 +6423,54 @@
       ]
     },
     {
+      "cve": "CVE-2026-151515",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-14",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "axios: Denial of service via large numeric array indices in FormData JSON conversion",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-dashboard",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-hub",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Under investigation"
+        },
+        {
+          "package": "python-galaxy-ng",
+          "state": "Under investigation"
+        },
+        {
+          "package": "python3.11-galaxy-ng",
+          "state": "Under investigation"
+        },
+        {
+          "package": "python3.12-galaxy-ng",
+          "state": "Under investigation"
+        },
+        {
+          "package": "python3x-galaxy-ng",
+          "state": "Under investigation"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-25639",
       "cvss3": 7.5,
       "fixes": [
@@ -7616,7 +7664,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-12T00:26:57Z",
+  "last_updated": "2026-12-15T03:32:47Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",
@@ -8048,6 +8096,52 @@
       "severity": "Important",
       "summary": "litellm: BerriAI LiteLLM before 1.103.10 Unauthenticated File Read on Enterprise Proxy",
       "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-151515",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-14",
+      "severity": "Important",
+      "summary": "axios: Denial of service via large numeric array indices in FormData JSON conversion",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-dashboard",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-hub",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Under investigation"
+        },
+        {
+          "package": "python-galaxy-ng",
+          "state": "Under investigation"
+        },
+        {
+          "package": "python3.11-galaxy-ng",
+          "state": "Under investigation"
+        },
+        {
+          "package": "python3.12-galaxy-ng",
+          "state": "Under investigation"
+        },
+        {
+          "package": "python3x-galaxy-ng",
+          "state": "Under investigation"
+        }
+      ]
     },
     {
       "cve": "CVE-2026-62980",

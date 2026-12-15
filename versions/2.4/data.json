@@ -3787,7 +3787,7 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/controller-rhel8/63a330b8d571d0d2599b96cc",
       "counts": {
         "Critical": 0,
-        "Important": 0,
+        "Important": 3,
         "Low": 0,
         "Moderate": 0
       },
@@ -3852,7 +3852,7 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/eda-controller-rhel8/642357ed8ba3444eae19510b",
       "counts": {
         "Critical": 0,
-        "Important": 0,
+        "Important": 2,
         "Low": 0,
         "Moderate": 0
       },
@@ -3865,7 +3865,7 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/eda-controller-ui-rhel8/64235800e570e497dde90044",
       "counts": {
         "Critical": 0,
-        "Important": 1,
+        "Important": 3,
         "Low": 0,
         "Moderate": 1
       },
@@ -3891,7 +3891,7 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-minimal-rhel8/63a3338544b6f291781716c7",
       "counts": {
         "Critical": 0,
-        "Important": 0,
+        "Important": 1,
         "Low": 0,
         "Moderate": 0
       },
@@ -3943,7 +3943,7 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/hub-rhel8/63a3342d36f722e944e1b580",
       "counts": {
         "Critical": 0,
-        "Important": 1,
+        "Important": 3,
         "Low": 0,
         "Moderate": 1
       },
@@ -3956,7 +3956,7 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/hub-web-rhel8/63a334fccdc6fa07ca9d84b5",
       "counts": {
         "Critical": 0,
-        "Important": 1,
+        "Important": 3,
         "Low": 0,
         "Moderate": 1
       },
@@ -3969,7 +3969,7 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/lightspeed-rhel8/665f3b2bc83b18e56fdc4725",
       "counts": {
         "Critical": 0,
-        "Important": 0,
+        "Important": 2,
         "Low": 0,
         "Moderate": 0
       },
@@ -3992,7 +3992,7 @@
       "tag": "2.4"
     }
   ],
-  "last_updated": "2026-12-15T03:32:47Z",
+  "last_updated": "2026-12-15T20:23:00Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",

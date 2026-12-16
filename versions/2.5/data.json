@@ -1522,39 +1522,6 @@
       ]
     },
     {
-      "cve": "CVE-2026-91776",
-      "cvss3": 7.5,
-      "fixes": [],
-      "open": [
-        {
-          "package": "de-minimal",
-          "state": "Under investigation"
-        }
-      ],
-      "public_date": "2026-09-23",
-      "severity": "Important",
-      "status": "Under investigation",
-      "summary": "jackson-databind: Denial of Service via unbounded cache growth in TypeDeserializerBase",
-      "unversioned_open": [
-        {
-          "package": "python-drools-jpy-jar",
-          "state": "Under investigation"
-        },
-        {
-          "package": "python3.11-drools-jpy-jar",
-          "state": "Under investigation"
-        },
-        {
-          "package": "python3.12-drools-jpy-jar",
-          "state": "Under investigation"
-        },
-        {
-          "package": "python3x-drools-jpy-jar",
-          "state": "Under investigation"
-        }
-      ]
-    },
-    {
       "cve": "CVE-2026-105929",
       "cvss3": 8.1,
       "fixes": [],
@@ -2273,6 +2240,39 @@
       "status": "Fix deferred",
       "summary": "pyasn1: Denial of Service via crafted ASN.1 OBJECT IDENTIFIER",
       "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-91776",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "de-minimal",
+          "state": "Fix deferred"
+        }
+      ],
+      "public_date": "2026-09-23",
+      "severity": "Important",
+      "status": "Fix deferred",
+      "summary": "jackson-databind: Denial of Service via unbounded cache growth in TypeDeserializerBase",
+      "unversioned_open": [
+        {
+          "package": "python-drools-jpy-jar",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-drools-jpy-jar",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-drools-jpy-jar",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3x-drools-jpy-jar",
+          "state": "Fix deferred"
+        }
+      ]
     },
     {
       "cve": "CVE-2026-111182",
@@ -4059,10 +4059,6 @@
           "state": "Affected"
         },
         {
-          "package": "python3.11-bracex",
-          "state": "Affected"
-        },
-        {
           "package": "python3.12-bracex",
           "state": "Affected"
         }
@@ -4080,10 +4076,6 @@
       "unversioned_open": [
         {
           "package": "python-bracex",
-          "state": "Affected"
-        },
-        {
-          "package": "python3.11-bracex",
           "state": "Affected"
         },
         {
@@ -4904,9 +4896,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/controller-rhel8/650a5670acdb2bef1d5d3a1b",
       "counts": {
         "Critical": 0,
-        "Important": 3,
+        "Important": 5,
         "Low": 0,
-        "Moderate": 0
+        "Moderate": 5
       },
       "created": "2026-12-14",
       "name": "controller",
@@ -4919,7 +4911,7 @@
         "Critical": 0,
         "Important": 2,
         "Low": 0,
-        "Moderate": 0
+        "Moderate": 5
       },
       "created": "2026-12-14",
       "name": "de-minimal",
@@ -4930,9 +4922,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-minimal-rhel9/650a5672a370728c710acaab",
       "counts": {
         "Critical": 0,
-        "Important": 1,
-        "Low": 4,
-        "Moderate": 11
+        "Important": 4,
+        "Low": 5,
+        "Moderate": 12
       },
       "created": "2026-12-14",
       "name": "de-minimal",
@@ -4956,9 +4948,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-supported-rhel9/650a5674ad524b664b693729",
       "counts": {
         "Critical": 0,
-        "Important": 1,
-        "Low": 4,
-        "Moderate": 11
+        "Important": 4,
+        "Low": 5,
+        "Moderate": 12
       },
       "created": "2026-12-14",
       "name": "de-supported",
@@ -5008,9 +5000,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ee-minimal-rhel9/650a567e82adff7ec49ffba5",
       "counts": {
         "Critical": 0,
-        "Important": 0,
-        "Low": 4,
-        "Moderate": 11
+        "Important": 3,
+        "Low": 5,
+        "Moderate": 12
       },
       "created": "2026-12-14",
       "name": "ee-minimal",
@@ -5049,7 +5041,7 @@
         "Critical": 0,
         "Important": 0,
         "Low": 0,
-        "Moderate": 0
+        "Moderate": 4
       },
       "created": "2026-12-14",
       "name": "gateway-proxy",
@@ -5073,9 +5065,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/hub-rhel8/650a5678404cc95b7471f18d",
       "counts": {
         "Critical": 0,
-        "Important": 3,
+        "Important": 5,
         "Low": 0,
-        "Moderate": 2
+        "Moderate": 7
       },
       "created": "2026-12-14",
       "name": "hub",
@@ -5088,7 +5080,7 @@
         "Critical": 0,
         "Important": 3,
         "Low": 0,
-        "Moderate": 2
+        "Moderate": 7
       },
       "created": "2026-12-14",
       "name": "hub-web",
@@ -5114,7 +5106,7 @@
         "Critical": 0,
         "Important": 2,
         "Low": 0,
-        "Moderate": 0
+        "Moderate": 5
       },
       "created": "2026-12-14",
       "name": "lightspeed",
@@ -5140,7 +5132,7 @@
         "Critical": 0,
         "Important": 3,
         "Low": 0,
-        "Moderate": 2
+        "Moderate": 7
       },
       "created": "2026-12-14",
       "name": "receptor",
@@ -5148,7 +5140,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-16T02:55:31Z",
+  "last_updated": "2026-12-16T17:56:18Z",
   "open_issues": [
     {
       "cve": "CVE-2026-151681",
@@ -5637,10 +5629,6 @@
           "state": "Affected"
         },
         {
-          "package": "python3.11-bracex",
-          "state": "Affected"
-        },
-        {
           "package": "python3.12-bracex",
           "state": "Affected"
         }
@@ -5656,10 +5644,6 @@
       "unversioned_open": [
         {
           "package": "python-bracex",
-          "state": "Affected"
-        },
-        {
-          "package": "python3.11-bracex",
           "state": "Affected"
         },
         {

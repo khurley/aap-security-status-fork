@@ -2,6 +2,122 @@
   "advisories": [
     {
       "advisories": [
+        "RHSA-2026:116233"
+      ],
+      "cves": [
+        {
+          "cve": "CVE-2026-124827",
+          "cvss3": 8.8,
+          "public_date": "2026-12-02",
+          "severity": "Important",
+          "summary": "django: Server-side file-write via `RasterField` assignment"
+        },
+        {
+          "cve": "CVE-2026-139996",
+          "cvss3": 8.2,
+          "public_date": "2026-11-30",
+          "severity": "Important",
+          "summary": "react-router: Application disruption via prototype pollution during data deserialization"
+        },
+        {
+          "cve": "CVE-2026-118669",
+          "cvss3": 8.1,
+          "public_date": "2026-10-28",
+          "severity": "Important",
+          "summary": "oauthlib: privilege escalation via client identity confusion in token grant handlers"
+        },
+        {
+          "cve": "CVE-2026-140097",
+          "cvss3": 8.1,
+          "public_date": "2026-11-30",
+          "severity": "Important",
+          "summary": "Vite: Remote code execution using `__vite-browser-external` virtual module"
+        },
+        {
+          "cve": "CVE-2026-142554",
+          "cvss3": 7.7,
+          "public_date": "2026-12-15",
+          "severity": "Important",
+          "summary": "pulpcore: Azure Domain storage credentials disclosed via Domain API"
+        },
+        {
+          "cve": "CVE-2026-114145",
+          "cvss3": 7.5,
+          "public_date": "2026-10-21",
+          "severity": "Important",
+          "summary": "GitPython: arbitrary code execution via improper submodule path validation"
+        },
+        {
+          "cve": "CVE-2026-114613",
+          "cvss3": 7.5,
+          "public_date": "2026-10-22",
+          "severity": "Important",
+          "summary": "msgpack: Denial of Service via memory leak during map deserialization"
+        },
+        {
+          "cve": "CVE-2026-145672",
+          "cvss3": 7.5,
+          "public_date": "2026-12-06",
+          "severity": "Important",
+          "summary": "litellm: BerriAI LiteLLM before 1.103.10 Unauthenticated File Read on Enterprise Proxy"
+        },
+        {
+          "cve": "CVE-2026-16221",
+          "cvss3": 7.5,
+          "public_date": "2026-07-19",
+          "severity": "Important",
+          "summary": "fast-uri: Security policy bypass due to URL parsing inconsistency"
+        },
+        {
+          "cve": "CVE-2026-21226",
+          "cvss3": 7.5,
+          "public_date": "2026-01-13",
+          "severity": "Important",
+          "summary": "azure-core: Azure Core shared client library for Python Remote Code Execution Vulnerability"
+        },
+        {
+          "cve": "CVE-2026-69249",
+          "cvss3": 7.5,
+          "public_date": "2026-08-03",
+          "severity": "Important",
+          "summary": "python-cryptography: Duplicate self-signed intermediates can cause exponential path-building"
+        },
+        {
+          "cve": "CVE-2026-71491",
+          "cvss3": 7.5,
+          "public_date": "2026-08-17",
+          "severity": "Important",
+          "summary": "sqlparse: Denial of Service via quadratic CPU consumption in comment grouping"
+        },
+        {
+          "cve": "CVE-2026-119380",
+          "cvss3": 7.1,
+          "public_date": "2026-12-15",
+          "severity": "Important",
+          "summary": "pulpcore: ORM filter injection in GroupUserViewSet allows authenticated sensitive-attribute disclosure via status-code oracle"
+        },
+        {
+          "cve": "CVE-2026-130644",
+          "cvss3": 8.1,
+          "public_date": "2026-11-17",
+          "severity": "Moderate",
+          "summary": "ansible-core: ansible-galaxy collection install path traversal via unvalidated artifact-derived collection name allows file writes and directory deletion outside the collections path"
+        }
+      ],
+      "release_date": "2026-12-16",
+      "severity_counts": [
+        {
+          "count": 13,
+          "severity": "Important"
+        },
+        {
+          "count": 1,
+          "severity": "Moderate"
+        }
+      ]
+    },
+    {
+      "advisories": [
         "RHSA-2026:115963"
       ],
       "cves": [
@@ -695,7 +811,12 @@
     {
       "cve": "CVE-2026-124827",
       "cvss3": 8.8,
-      "fixes": [],
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:116233",
+          "release_date": "2026-12-16"
+        }
+      ],
       "open": [
         {
           "package": "aap-cloud-billing",
@@ -703,14 +824,6 @@
         },
         {
           "package": "hub",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed",
-          "state": "Affected"
-        },
-        {
-          "package": "metrics-service",
           "state": "Affected"
         }
       ],
@@ -1006,27 +1119,6 @@
       "unversioned_open": []
     },
     {
-      "cve": "CVE-2026-139996",
-      "cvss3": 8.2,
-      "fixes": [],
-      "open": [
-        {
-          "package": "gateway",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-11-30",
-      "severity": "Important",
-      "status": "Affected",
-      "summary": "react-router: Application disruption via prototype pollution during data deserialization",
-      "unversioned_open": [
-        {
-          "package": "aoc-azure-aap-installer",
-          "state": "Affected"
-        }
-      ]
-    },
-    {
       "cve": "CVE-2026-105929",
       "cvss3": 8.1,
       "fixes": [
@@ -1171,6 +1263,10 @@
       "cvss3": 8.1,
       "fixes": [
         {
+          "advisory": "RHSA-2026:116233",
+          "release_date": "2026-12-16"
+        },
+        {
           "advisory": "RHSA-2026:109836",
           "release_date": "2026-12-07"
         },
@@ -1190,10 +1286,6 @@
         },
         {
           "package": "gateway-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "hub",
           "state": "Affected"
         },
         {
@@ -1220,39 +1312,6 @@
         },
         {
           "package": "python3.12-oauthlib",
-          "state": "Affected"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-140097",
-      "cvss3": 8.1,
-      "fixes": [],
-      "open": [
-        {
-          "package": "gateway",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-11-30",
-      "severity": "Important",
-      "status": "Affected",
-      "summary": "Vite: Remote code execution using `__vite-browser-external` virtual module",
-      "unversioned_open": [
-        {
-          "package": "automation-controller",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "automation-eda-controller",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "automation-gateway",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "automation-platform-ui",
           "state": "Affected"
         }
       ]
@@ -1505,22 +1564,6 @@
       "severity": "Important",
       "status": "Affected",
       "summary": "ansible-core: argument injection in ansible-galaxy role install leads to arbitrary code execution",
-      "unversioned_open": []
-    },
-    {
-      "cve": "CVE-2026-142554",
-      "cvss3": 7.7,
-      "fixes": [],
-      "open": [
-        {
-          "package": "hub",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-12-15",
-      "severity": "Important",
-      "status": "Affected",
-      "summary": "pulpcore: Azure Domain storage credentials disclosed via Domain API",
       "unversioned_open": []
     },
     {
@@ -2123,14 +2166,15 @@
     {
       "cve": "CVE-2026-114145",
       "cvss3": 7.5,
-      "fixes": [],
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:116233",
+          "release_date": "2026-12-16"
+        }
+      ],
       "open": [
         {
           "package": "controller",
-          "state": "Affected"
-        },
-        {
-          "package": "hub",
           "state": "Affected"
         }
       ],
@@ -2143,14 +2187,15 @@
     {
       "cve": "CVE-2026-114613",
       "cvss3": 7.5,
-      "fixes": [],
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:116233",
+          "release_date": "2026-12-16"
+        }
+      ],
       "open": [
         {
           "package": "controller",
-          "state": "Affected"
-        },
-        {
-          "package": "hub",
           "state": "Affected"
         }
       ],
@@ -2602,30 +2647,15 @@
       ]
     },
     {
-      "cve": "CVE-2026-145672",
-      "cvss3": 7.5,
-      "fixes": [],
-      "open": [
-        {
-          "package": "lightspeed-chatbot",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-12-06",
-      "severity": "Important",
-      "status": "Affected",
-      "summary": "litellm: BerriAI LiteLLM before 1.103.10 Unauthenticated File Read on Enterprise Proxy",
-      "unversioned_open": []
-    },
-    {
       "cve": "CVE-2026-16221",
       "cvss3": 7.5,
-      "fixes": [],
-      "open": [
+      "fixes": [
         {
-          "package": "gateway",
-          "state": "Affected"
-        },
+          "advisory": "RHSA-2026:116233",
+          "release_date": "2026-12-16"
+        }
+      ],
+      "open": [
         {
           "package": "mcp-server",
           "state": "Affected"
@@ -2643,36 +2673,6 @@
         {
           "package": "automation-platform-ui",
           "state": "Affected"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-21226",
-      "cvss3": 7.5,
-      "fixes": [
-        {
-          "advisory": "RHSA-2026:100749",
-          "release_date": "2026-11-20"
-        }
-      ],
-      "open": [
-        {
-          "package": "controller",
-          "state": "Affected"
-        },
-        {
-          "package": "ee-supported",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-01-13",
-      "severity": "Important",
-      "status": "Affected",
-      "summary": "azure-core: Azure Core shared client library for Python Remote Code Execution Vulnerability",
-      "unversioned_open": [
-        {
-          "package": "python3.12-azure-core",
-          "state": "Fix deferred"
         }
       ]
     },
@@ -3043,47 +3043,13 @@
       "unversioned_open": []
     },
     {
-      "cve": "CVE-2026-69249",
-      "cvss3": 7.5,
-      "fixes": [
-        {
-          "advisory": "RHSA-2026:109836",
-          "release_date": "2026-12-07"
-        },
-        {
-          "advisory": "RHSA-2026:100749",
-          "release_date": "2026-11-20"
-        },
-        {
-          "advisory": "RHSA-2026:100716",
-          "release_date": "2026-11-19"
-        }
-      ],
-      "open": [
-        {
-          "package": "eda-controller",
-          "state": "Affected"
-        },
-        {
-          "package": "ee-supported",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-08-03",
-      "severity": "Important",
-      "status": "Affected",
-      "summary": "python-cryptography: Duplicate self-signed intermediates can cause exponential path-building",
-      "unversioned_open": [
-        {
-          "package": "python3x-cryptography",
-          "state": "Fix deferred"
-        }
-      ]
-    },
-    {
       "cve": "CVE-2026-71491",
       "cvss3": 7.5,
       "fixes": [
+        {
+          "advisory": "RHSA-2026:116233",
+          "release_date": "2026-12-16"
+        },
         {
           "advisory": "RHSA-2026:71177",
           "release_date": "2026-09-23"
@@ -3104,10 +3070,6 @@
         },
         {
           "package": "ansible-dev-tools",
-          "state": "Affected"
-        },
-        {
-          "package": "controller",
           "state": "Affected"
         }
       ],
@@ -3851,39 +3813,6 @@
       "unversioned_open": []
     },
     {
-      "cve": "CVE-2026-119380",
-      "cvss3": 7.1,
-      "fixes": [],
-      "open": [
-        {
-          "package": "hub",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-12-15",
-      "severity": "Important",
-      "status": "Affected",
-      "summary": "pulpcore: ORM filter injection in GroupUserViewSet allows authenticated sensitive-attribute disclosure via status-code oracle",
-      "unversioned_open": [
-        {
-          "package": "python-pulpcore",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "python3.11-pulpcore",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "python3.12-pulpcore",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "python3x-pulpcore",
-          "state": "Fix deferred"
-        }
-      ]
-    },
-    {
       "cve": "CVE-2026-71556",
       "cvss3": 7.1,
       "fixes": [],
@@ -3943,7 +3872,12 @@
     {
       "cve": "CVE-2026-130644",
       "cvss3": 8.1,
-      "fixes": [],
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:116233",
+          "release_date": "2026-12-16"
+        }
+      ],
       "open": [
         {
           "package": "aap-cloud-billing-operator",
@@ -3975,10 +3909,6 @@
         },
         {
           "package": "hub-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "metrics-service-operator",
           "state": "Affected"
         },
         {
@@ -4193,43 +4123,6 @@
       "status": "Under investigation",
       "summary": "Bouncy Castle for Java: Denial of Service via unchecked DTLS handshake reassembler buffer allocation",
       "unversioned_open": []
-    },
-    {
-      "cve": "CVE-2026-91776",
-      "cvss3": 7.5,
-      "fixes": [],
-      "open": [
-        {
-          "package": "de-minimal",
-          "state": "Under investigation"
-        },
-        {
-          "package": "de-supported",
-          "state": "Under investigation"
-        }
-      ],
-      "public_date": "2026-09-23",
-      "severity": "Important",
-      "status": "Under investigation",
-      "summary": "jackson-databind: Denial of Service via unbounded cache growth in TypeDeserializerBase",
-      "unversioned_open": [
-        {
-          "package": "python-drools-jpy-jar",
-          "state": "Under investigation"
-        },
-        {
-          "package": "python3.11-drools-jpy-jar",
-          "state": "Under investigation"
-        },
-        {
-          "package": "python3.12-drools-jpy-jar",
-          "state": "Under investigation"
-        },
-        {
-          "package": "python3x-drools-jpy-jar",
-          "state": "Under investigation"
-        }
-      ]
     },
     {
       "cve": "CVE-2026-59650",
@@ -4652,6 +4545,27 @@
       ]
     },
     {
+      "cve": "CVE-2026-139996",
+      "cvss3": 8.2,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:116233",
+          "release_date": "2026-12-16"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "react-router: Application disruption via prototype pollution during data deserialization",
+      "unversioned_open": [
+        {
+          "package": "aoc-azure-aap-installer",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-140004",
       "cvss3": 8.2,
       "fixes": [],
@@ -4720,6 +4634,39 @@
         {
           "package": "automation-platform-ui",
           "state": "Under investigation"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-140097",
+      "cvss3": 8.1,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:116233",
+          "release_date": "2026-12-16"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "Vite: Remote code execution using `__vite-browser-external` virtual module",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
         }
       ]
     },
@@ -5447,6 +5394,31 @@
       ]
     },
     {
+      "cve": "CVE-2026-21226",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:116233",
+          "release_date": "2026-12-16"
+        },
+        {
+          "advisory": "RHSA-2026:100749",
+          "release_date": "2026-11-20"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-01-13",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "azure-core: Azure Core shared client library for Python Remote Code Execution Vulnerability",
+      "unversioned_open": [
+        {
+          "package": "python3.12-azure-core",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-21441",
       "cvss3": 7.5,
       "fixes": [],
@@ -5871,10 +5843,6 @@
           "state": "Affected"
         },
         {
-          "package": "python3.11-bracex",
-          "state": "Affected"
-        },
-        {
           "package": "python3.12-bracex",
           "state": "Affected"
         }
@@ -5892,10 +5860,6 @@
       "unversioned_open": [
         {
           "package": "python-bracex",
-          "state": "Affected"
-        },
-        {
-          "package": "python3.11-bracex",
           "state": "Affected"
         },
         {
@@ -5938,6 +5902,67 @@
         {
           "package": "automation-platform-ui",
           "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-69249",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:116233",
+          "release_date": "2026-12-16"
+        },
+        {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        },
+        {
+          "advisory": "RHSA-2026:100749",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100716",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-08-03",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "python-cryptography: Duplicate self-signed intermediates can cause exponential path-building",
+      "unversioned_open": [
+        {
+          "package": "python3x-cryptography",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-91776",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-09-23",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "jackson-databind: Denial of Service via unbounded cache growth in TypeDeserializerBase",
+      "unversioned_open": [
+        {
+          "package": "python-drools-jpy-jar",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-drools-jpy-jar",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-drools-jpy-jar",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3x-drools-jpy-jar",
+          "state": "Fix deferred"
         }
       ]
     },
@@ -6269,6 +6294,39 @@
       ]
     },
     {
+      "cve": "CVE-2026-119380",
+      "cvss3": 7.1,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:116233",
+          "release_date": "2026-12-16"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-12-15",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "pulpcore: ORM filter injection in GroupUserViewSet allows authenticated sensitive-attribute disclosure via status-code oracle",
+      "unversioned_open": [
+        {
+          "package": "python-pulpcore",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-pulpcore",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.12-pulpcore",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3x-pulpcore",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2025-62718",
       "cvss3": 7.0,
       "fixes": [],
@@ -6586,7 +6644,7 @@
         "Critical": 0,
         "Important": 6,
         "Low": 1,
-        "Moderate": 4
+        "Moderate": 5
       },
       "created": "2026-12-16",
       "name": "controller",
@@ -6625,7 +6683,7 @@
         "Critical": 0,
         "Important": 1,
         "Low": 1,
-        "Moderate": 4
+        "Moderate": 5
       },
       "created": "2026-12-16",
       "name": "eda-controller",
@@ -6636,9 +6694,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/eda-controller-ui-rhel9/69fb1e3999e6736b44831255",
       "counts": {
         "Critical": 0,
-        "Important": 4,
+        "Important": 6,
         "Low": 5,
-        "Moderate": 11
+        "Moderate": 12
       },
       "created": "2026-12-16",
       "name": "eda-controller-ui",
@@ -6675,7 +6733,7 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/gateway-proxy-rhel9/69fb1e3a621dc5685caf9da7",
       "counts": {
         "Critical": 0,
-        "Important": 0,
+        "Important": 2,
         "Low": 5,
         "Moderate": 11
       },
@@ -6690,7 +6748,7 @@
         "Critical": 0,
         "Important": 2,
         "Low": 1,
-        "Moderate": 0
+        "Moderate": 1
       },
       "created": "2026-12-16",
       "name": "gateway",
@@ -6703,7 +6761,7 @@
         "Critical": 0,
         "Important": 1,
         "Low": 1,
-        "Moderate": 4
+        "Moderate": 5
       },
       "created": "2026-12-16",
       "name": "hub",
@@ -6714,9 +6772,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/hub-web-rhel9/69fb1e3b99e6736b44831264",
       "counts": {
         "Critical": 0,
-        "Important": 7,
+        "Important": 9,
         "Low": 5,
-        "Moderate": 13
+        "Moderate": 14
       },
       "created": "2026-12-16",
       "name": "hub-web",
@@ -6728,8 +6786,8 @@
       "counts": {
         "Critical": 0,
         "Important": 18,
-        "Low": 1,
-        "Moderate": 24
+        "Low": 6,
+        "Moderate": 26
       },
       "created": "2026-12-16",
       "name": "lightspeed-chatbot",
@@ -6742,7 +6800,7 @@
         "Critical": 0,
         "Important": 2,
         "Low": 1,
-        "Moderate": 0
+        "Moderate": 1
       },
       "created": "2026-12-16",
       "name": "lightspeed",
@@ -6768,7 +6826,7 @@
         "Critical": 0,
         "Important": 1,
         "Low": 1,
-        "Moderate": 0
+        "Moderate": 1
       },
       "created": "2026-12-16",
       "name": "mcp-tools",
@@ -6781,7 +6839,7 @@
         "Critical": 0,
         "Important": 2,
         "Low": 1,
-        "Moderate": 0
+        "Moderate": 1
       },
       "created": "2026-12-16",
       "name": "metrics-service",
@@ -6807,7 +6865,7 @@
         "Critical": 0,
         "Important": 2,
         "Low": 1,
-        "Moderate": 0
+        "Moderate": 1
       },
       "created": "2026-12-16",
       "name": "receptor",
@@ -6815,7 +6873,7 @@
       "tag": "v1.6.11"
     }
   ],
-  "last_updated": "2026-12-16T02:55:31Z",
+  "last_updated": "2026-12-16T17:56:18Z",
   "open_issues": [
     {
       "cve": "CVE-2026-151681",
@@ -6854,14 +6912,6 @@
         {
           "package": "hub",
           "state": "Affected"
-        },
-        {
-          "package": "lightspeed",
-          "state": "Affected"
-        },
-        {
-          "package": "metrics-service",
-          "state": "Affected"
         }
       ],
       "public_date": "2026-12-02",
@@ -6885,12 +6935,7 @@
     {
       "cve": "CVE-2026-139996",
       "cvss3": 8.2,
-      "open": [
-        {
-          "package": "gateway",
-          "state": "Affected"
-        }
-      ],
+      "open": [],
       "public_date": "2026-11-30",
       "severity": "Important",
       "summary": "react-router: Application disruption via prototype pollution during data deserialization",
@@ -6964,12 +7009,7 @@
     {
       "cve": "CVE-2026-140097",
       "cvss3": 8.1,
-      "open": [
-        {
-          "package": "gateway",
-          "state": "Affected"
-        }
-      ],
+      "open": [],
       "public_date": "2026-11-30",
       "severity": "Important",
       "summary": "Vite: Remote code execution using `__vite-browser-external` virtual module",
@@ -6991,20 +7031,6 @@
           "state": "Affected"
         }
       ]
-    },
-    {
-      "cve": "CVE-2026-142554",
-      "cvss3": 7.7,
-      "open": [
-        {
-          "package": "hub",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-12-15",
-      "severity": "Important",
-      "summary": "pulpcore: Azure Domain storage credentials disclosed via Domain API",
-      "unversioned_open": []
     },
     {
       "cve": "CVE-2026-119192",
@@ -7287,20 +7313,6 @@
       ]
     },
     {
-      "cve": "CVE-2026-145672",
-      "cvss3": 7.5,
-      "open": [
-        {
-          "package": "lightspeed-chatbot",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-12-06",
-      "severity": "Important",
-      "summary": "litellm: BerriAI LiteLLM before 1.103.10 Unauthenticated File Read on Enterprise Proxy",
-      "unversioned_open": []
-    },
-    {
       "cve": "CVE-2026-151515",
       "cvss3": 7.5,
       "open": [],
@@ -7359,10 +7371,6 @@
           "state": "Affected"
         },
         {
-          "package": "python3.11-bracex",
-          "state": "Affected"
-        },
-        {
           "package": "python3.12-bracex",
           "state": "Affected"
         }
@@ -7378,10 +7386,6 @@
       "unversioned_open": [
         {
           "package": "python-bracex",
-          "state": "Affected"
-        },
-        {
-          "package": "python3.11-bracex",
           "state": "Affected"
         },
         {
@@ -7407,12 +7411,7 @@
     {
       "cve": "CVE-2026-119380",
       "cvss3": 7.1,
-      "open": [
-        {
-          "package": "hub",
-          "state": "Affected"
-        }
-      ],
+      "open": [],
       "public_date": "2026-12-15",
       "severity": "Important",
       "summary": "pulpcore: ORM filter injection in GroupUserViewSet allows authenticated sensitive-attribute disclosure via status-code oracle",
@@ -7469,10 +7468,6 @@
         },
         {
           "package": "hub-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "metrics-service-operator",
           "state": "Affected"
         },
         {

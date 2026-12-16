@@ -3,7 +3,7 @@
 
 [← AAP 2.4 security status](README.md) · [All versions](../../README.md) · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 16, 2026 at 02:55 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 16, 2026 at 17:56 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/).
@@ -15,8 +15,8 @@ This list comes from Red Hat's CVE data for AAP. CVEs in RHEL packages inside AA
 | Status | CVEs | Meaning |
 | :-- | --: | :-- |
 | [Affected](#affected) | 12 | Red Hat lists the AAP 2.4 package or image as affected. A fix is expected. |
-| [Under investigation](#under-investigation) | 3 | Red Hat is still assessing how it affects AAP 2.4. |
-| [Fix deferred](#fix-deferred) | 38 | Affected, but no fix is currently planned. Red Hat may still fix it later. |
+| [Under investigation](#under-investigation) | 2 | Red Hat is still assessing how it affects AAP 2.4. |
+| [Fix deferred](#fix-deferred) | 39 | Affected, but no fix is currently planned. Red Hat may still fix it later. |
 | [Version not specified](#version-not-specified) | 91 | RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They appear on every version's page. |
 
 ## Affected
@@ -46,7 +46,6 @@ Red Hat is still assessing how it affects AAP 2.4.
 | :-- | :-- | --: | :-- | :-- | :-- | :-- | :-- |
 | [CVE-2026-84370](https://access.redhat.com/security/cve/CVE-2026-84370) | Important | 8.2 | 2026-09-01 | svgo: Arbitrary script execution via incomplete executable link filtering | lightspeed (Under investigation) | automation-controller, automation-eda-controller, automation-gateway, automation-platform-ui (Under investigation) |  |
 | [CVE-2026-110879](https://access.redhat.com/security/cve/CVE-2026-110879) | Important | 8.1 | 2026-10-20 | Jackson-databind: PolymorphicTypeValidator bypass via generic type arguments and array element types in jackson-databind allows arbitrary class instantiation (incomplete fix for CV | de-minimal (Under investigation) | python-drools-jpy-jar, python3.11-drools-jpy-jar, python3.12-drools-jpy-jar, python3x-drools-jpy-jar (Under investigation) |  |
-| [CVE-2026-91776](https://access.redhat.com/security/cve/CVE-2026-91776) | Important | 7.5 | 2026-09-23 | jackson-databind: Denial of Service via unbounded cache growth in TypeDeserializerBase | de-minimal (Under investigation) | python-drools-jpy-jar, python3.11-drools-jpy-jar, python3.12-drools-jpy-jar, python3x-drools-jpy-jar (Under investigation) |  |
 
 ## Fix deferred
 
@@ -85,6 +84,7 @@ Affected, but no fix is currently planned. Red Hat may still fix it later.
 | [CVE-2026-16221](https://access.redhat.com/security/cve/CVE-2026-16221) | Important | 7.5 | 2026-07-19 | fast-uri: Security policy bypass due to URL parsing inconsistency | lightspeed (Fix deferred) | automation-platform-ui (Affected); automation-gateway (Fix deferred) |  |
 | [CVE-2026-21226](https://access.redhat.com/security/cve/CVE-2026-21226) | Important | 7.5 | 2026-01-13 | azure-core: Azure Core shared client library for Python Remote Code Execution Vulnerability | controller (Fix deferred) | python3.12-azure-core (Fix deferred) |  |
 | [CVE-2026-59885](https://access.redhat.com/security/cve/CVE-2026-59885) | Important | 7.5 | 2026-07-14 | pyasn1: Denial of Service via crafted ASN.1 OBJECT IDENTIFIER | ee-minimal, ee-supported, lightspeed, platform-resource-runner (Fix deferred) |  |  |
+| [CVE-2026-91776](https://access.redhat.com/security/cve/CVE-2026-91776) | Important | 7.5 | 2026-09-23 | jackson-databind: Denial of Service via unbounded cache growth in TypeDeserializerBase | de-minimal (Fix deferred) | python3.11-drools-jpy-jar (Affected); python-drools-jpy-jar, python3.12-drools-jpy-jar, python3x-drools-jpy-jar (Fix deferred) |  |
 | [CVE-2026-111182](https://access.redhat.com/security/cve/CVE-2026-111182) | Important | 7.4 | 2026-12-10 | orjson: Access control bypass via JSON key cache poisoning | lightspeed (Fix deferred) |  |  |
 | [CVE-2026-115908](https://access.redhat.com/security/cve/CVE-2026-115908) | Important | 7.4 | 2026-10-26 | zip: Arbitrary file overwrite via improper symbolic link validation during extraction | ee-supported, lightspeed (Fix deferred) | automation-dashboard (Fix deferred) |  |
 | [CVE-2026-119190](https://access.redhat.com/security/cve/CVE-2026-119190) | Important | 7.4 | 2026-10-29 | node-forge: Server or client impersonation via improper handling of deprecated certificate extensions | lightspeed (Fix deferred) | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |  |
@@ -165,8 +165,8 @@ RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They a
 | [CVE-2026-55379](https://access.redhat.com/security/cve/CVE-2026-55379) | Important | 7.5 | 2026-07-06 | Pillow: Denial of Service via crafted BDF font file | automation-dashboard (Affected) |
 | [CVE-2026-55380](https://access.redhat.com/security/cve/CVE-2026-55380) | Important | 7.5 | 2026-07-06 | Pillow: Denial of Service via crafted GD 2.x image file | automation-dashboard (Affected) |
 | [CVE-2026-59877](https://access.redhat.com/security/cve/CVE-2026-59877) | Important | 7.5 | 2026-07-08 | protobufjs: Denial of Service via crafted .proto schema | automation-platform-ui (Affected) |
-| [CVE-2026-62980](https://access.redhat.com/security/cve/CVE-2026-62980) | Important | 7.5 | 2026-12-09 | bracex: Denial of Service (DoS) via uncontrolled recursion during string expansion | python-bracex, python3.11-bracex, python3.12-bracex (Affected) |
-| [CVE-2026-62981](https://access.redhat.com/security/cve/CVE-2026-62981) | Important | 7.5 | 2026-12-09 | bracex: Denial of Service via improper handling of empty comma slots in brace expansion | python-bracex, python3.11-bracex, python3.12-bracex (Affected) |
+| [CVE-2026-62980](https://access.redhat.com/security/cve/CVE-2026-62980) | Important | 7.5 | 2026-12-09 | bracex: Denial of Service (DoS) via uncontrolled recursion during string expansion | python-bracex, python3.12-bracex (Affected) |
+| [CVE-2026-62981](https://access.redhat.com/security/cve/CVE-2026-62981) | Important | 7.5 | 2026-12-09 | bracex: Denial of Service via improper handling of empty comma slots in brace expansion | python-bracex, python3.12-bracex (Affected) |
 | [CVE-2026-6321](https://access.redhat.com/security/cve/CVE-2026-6321) | Important | 7.5 | 2026-05-04 | fast-uri: Path traversal vulnerability allows bypass of security policies | automation-dashboard (Affected) |
 | [CVE-2026-69152](https://access.redhat.com/security/cve/CVE-2026-69152) | Important | 7.5 | 2026-08-03 | brace-expansion: DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitigation | automation-platform-ui (Affected) |
 | [CVE-2026-69249](https://access.redhat.com/security/cve/CVE-2026-69249) | Important | 7.5 | 2026-08-03 | python-cryptography: Duplicate self-signed intermediates can cause exponential path-building | python3x-cryptography (Fix deferred) |

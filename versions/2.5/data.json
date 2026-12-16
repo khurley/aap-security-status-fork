@@ -166,6 +166,30 @@
       ]
     },
     {
+      "cve": "CVE-2026-151681",
+      "cvss3": 9.9,
+      "fixes": [],
+      "open": [
+        {
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-12-09",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "ansible-automation-platform/automation-portal-rhel9-operator: potential privilege escalation due to OLMv0 RBAC role aggregation",
+      "unversioned_open": []
+    },
+    {
       "cve": "CVE-2026-28498",
       "cvss3": 9.1,
       "fixes": [],
@@ -1626,6 +1650,26 @@
       ]
     },
     {
+      "cve": "CVE-2026-120506",
+      "cvss3": 8.1,
+      "fixes": [],
+      "open": [
+        {
+          "package": "lightspeed",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Fix deferred"
+        }
+      ],
+      "public_date": "2026-12-08",
+      "severity": "Important",
+      "status": "Fix deferred",
+      "summary": "orjson: Arbitrary code execution via heap buffer overflow during JSON serialization",
+      "unversioned_open": []
+    },
+    {
       "cve": "CVE-2026-121520",
       "cvss3": 7.9,
       "fixes": [],
@@ -2100,6 +2144,22 @@
       ]
     },
     {
+      "cve": "CVE-2026-126190",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Fix deferred"
+        }
+      ],
+      "public_date": "2026-11-12",
+      "severity": "Important",
+      "status": "Fix deferred",
+      "summary": "soupsieve: Denial of Service via inefficient descendant selector matching",
+      "unversioned_open": []
+    },
+    {
       "cve": "CVE-2026-126297",
       "cvss3": 7.5,
       "fixes": [],
@@ -2113,6 +2173,22 @@
       "severity": "Important",
       "status": "Fix deferred",
       "summary": "nltk: Denial of Service via nested span rescans in ConllCorpusReader",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-126299",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Fix deferred"
+        }
+      ],
+      "public_date": "2026-11-13",
+      "severity": "Important",
+      "status": "Fix deferred",
+      "summary": "nltk: Denial of Service via inefficient parsing of crafted lexicon input",
       "unversioned_open": []
     },
     {
@@ -2894,66 +2970,6 @@
       "unversioned_open": [
         {
           "package": "automation-dashboard",
-          "state": "Affected"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-113722",
-      "cvss3": 7.8,
-      "fixes": [],
-      "open": [],
-      "public_date": "2026-10-20",
-      "severity": "Important",
-      "status": "Version not specified",
-      "summary": "virtualenv: arbitrary code execution via improperly quoted interpreter paths in script launchers",
-      "unversioned_open": [
-        {
-          "package": "python-virtualenv",
-          "state": "Affected"
-        },
-        {
-          "package": "python3.12-virtualenv",
-          "state": "Affected"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-113723",
-      "cvss3": 7.8,
-      "fixes": [],
-      "open": [],
-      "public_date": "2026-10-20",
-      "severity": "Important",
-      "status": "Version not specified",
-      "summary": "virtualenv: Arbitrary code execution via malicious prompt text",
-      "unversioned_open": [
-        {
-          "package": "python-virtualenv",
-          "state": "Affected"
-        },
-        {
-          "package": "python3.12-virtualenv",
-          "state": "Affected"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-113725",
-      "cvss3": 7.8,
-      "fixes": [],
-      "open": [],
-      "public_date": "2026-10-20",
-      "severity": "Important",
-      "status": "Version not specified",
-      "summary": "virtualenv: arbitrary code execution via crafted environment name",
-      "unversioned_open": [
-        {
-          "package": "python-virtualenv",
-          "state": "Affected"
-        },
-        {
-          "package": "python3.12-virtualenv",
           "state": "Affected"
         }
       ]
@@ -4435,6 +4451,34 @@
       ]
     },
     {
+      "cve": "CVE-2026-119380",
+      "cvss3": 7.1,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-15",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "pulpcore: ORM filter injection in GroupUserViewSet allows authenticated sensitive-attribute disclosure via status-code oracle",
+      "unversioned_open": [
+        {
+          "package": "python-pulpcore",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-pulpcore",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.12-pulpcore",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3x-pulpcore",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2025-62718",
       "cvss3": 7.0,
       "fixes": [
@@ -4901,7 +4945,7 @@
         "Critical": 0,
         "Important": 2,
         "Low": 0,
-        "Moderate": 0
+        "Moderate": 5
       },
       "created": "2026-12-14",
       "name": "de-supported",
@@ -4927,7 +4971,7 @@
         "Critical": 0,
         "Important": 2,
         "Low": 0,
-        "Moderate": 0
+        "Moderate": 5
       },
       "created": "2026-12-14",
       "name": "eda-controller",
@@ -4940,7 +4984,7 @@
         "Critical": 0,
         "Important": 3,
         "Low": 0,
-        "Moderate": 1
+        "Moderate": 6
       },
       "created": "2026-12-14",
       "name": "eda-controller-ui",
@@ -4953,7 +4997,7 @@
         "Critical": 0,
         "Important": 1,
         "Low": 0,
-        "Moderate": 0
+        "Moderate": 5
       },
       "created": "2026-12-14",
       "name": "ee-minimal",
@@ -5018,7 +5062,7 @@
         "Critical": 0,
         "Important": 2,
         "Low": 0,
-        "Moderate": 0
+        "Moderate": 5
       },
       "created": "2026-12-14",
       "name": "gateway",
@@ -5055,9 +5099,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/lightspeed-chatbot-rhel8/67eefd8c315ebed53e80cd2d",
       "counts": {
         "Critical": 1,
-        "Important": 60,
+        "Important": 61,
         "Low": 12,
-        "Moderate": 111
+        "Moderate": 116
       },
       "created": "2026-03-31",
       "name": "lightspeed-chatbot",
@@ -5104,8 +5148,30 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-15T20:23:00Z",
+  "last_updated": "2026-12-16T02:55:31Z",
   "open_issues": [
+    {
+      "cve": "CVE-2026-151681",
+      "cvss3": 9.9,
+      "open": [
+        {
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-12-09",
+      "severity": "Important",
+      "summary": "ansible-automation-platform/automation-portal-rhel9-operator: potential privilege escalation due to OLMv0 RBAC role aggregation",
+      "unversioned_open": []
+    },
     {
       "cve": "CVE-2026-124827",
       "cvss3": 8.8,
@@ -5196,6 +5262,24 @@
       "public_date": "2026-11-17",
       "severity": "Important",
       "summary": "ansible-core: ansible-galaxy role install path traversal via unvalidated role name allows file writes and directory deletion outside the roles directory",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-120506",
+      "cvss3": 8.1,
+      "open": [
+        {
+          "package": "lightspeed",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Fix deferred"
+        }
+      ],
+      "public_date": "2026-12-08",
+      "severity": "Important",
+      "summary": "orjson: Arbitrary code execution via heap buffer overflow during JSON serialization",
       "unversioned_open": []
     },
     {
@@ -5613,6 +5697,32 @@
         {
           "package": "automation-platform-ui",
           "state": "Under investigation"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-119380",
+      "cvss3": 7.1,
+      "open": [],
+      "public_date": "2026-12-15",
+      "severity": "Important",
+      "summary": "pulpcore: ORM filter injection in GroupUserViewSet allows authenticated sensitive-attribute disclosure via status-code oracle",
+      "unversioned_open": [
+        {
+          "package": "python-pulpcore",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-pulpcore",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.12-pulpcore",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3x-pulpcore",
+          "state": "Fix deferred"
         }
       ]
     },

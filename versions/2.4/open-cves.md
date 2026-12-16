@@ -3,21 +3,21 @@
 
 [← AAP 2.4 security status](README.md) · [All versions](../../README.md) · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 15, 2026 at 20:23 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 16, 2026 at 02:55 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/).
 
-**145** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.4: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
+**144** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.4: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
 
 This list comes from Red Hat's CVE data for AAP. CVEs in RHEL packages inside AAP images are usually filed under RHEL instead; see [inherited CVEs in current images](README.md#inherited-from-rhel-packages-in-current-images).
 
 | Status | CVEs | Meaning |
 | :-- | --: | :-- |
-| [Affected](#affected) | 11 | Red Hat lists the AAP 2.4 package or image as affected. A fix is expected. |
+| [Affected](#affected) | 12 | Red Hat lists the AAP 2.4 package or image as affected. A fix is expected. |
 | [Under investigation](#under-investigation) | 3 | Red Hat is still assessing how it affects AAP 2.4. |
 | [Fix deferred](#fix-deferred) | 38 | Affected, but no fix is currently planned. Red Hat may still fix it later. |
-| [Version not specified](#version-not-specified) | 93 | RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They appear on every version's page. |
+| [Version not specified](#version-not-specified) | 91 | RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They appear on every version's page. |
 
 ## Affected
 
@@ -26,6 +26,7 @@ Red Hat lists the AAP 2.4 package or image as affected. A fix is expected.
 | CVE | Severity | CVSS | Published | Summary | Open in AAP 2.4 | Also open (version not specified) | Fixed so far |
 | :-- | :-- | --: | :-- | :-- | :-- | :-- | :-- |
 | [CVE-2026-144304](https://access.redhat.com/security/cve/CVE-2026-144304) | Critical | 6.8 | 2026-10-20 | Certifi: Distrust eMudhra intermediate CA certificates due to security concerns | hub-operator, lightspeed-operator, platform-resource-operator (Affected); lightspeed (Fix deferred) | python-certifi, python3x-certifi (Fix deferred) |  |
+| [CVE-2026-151681](https://access.redhat.com/security/cve/CVE-2026-151681) | Important | 9.9 | 2026-12-09 | ansible-automation-platform/automation-portal-rhel9-operator: potential privilege escalation due to OLMv0 RBAC role aggregation | controller-operator, eda-controller-operator, hub-operator (Affected) |  |  |
 | [CVE-2026-1615](https://access.redhat.com/security/cve/CVE-2026-1615) | Important | 9.8 | 2026-02-09 | jsonpath: Arbitrary Code Execution via unsafe JSON Path expression evaluation | lightspeed (Affected) | aoc-azure-aap-installer (Affected) |  |
 | [CVE-2026-33186](https://access.redhat.com/security/cve/CVE-2026-33186) | Important | 9.1 | 2026-03-20 | gRPC-Go: Authorization bypass due to improper HTTP/2 path validation | aap-must-gather, controller-operator, eda-controller-operator, hub-operator, platform-resource-operator (Affected) |  |  |
 | [CVE-2026-89091](https://access.redhat.com/security/cve/CVE-2026-89091) | Important | 8.8 | 2026-09-25 | ansible-core: ansible-galaxy collection install symlink path escape allows arbitrary file write / code execution | ee-minimal, hub (Affected) | ansible-core (Affected) |  |
@@ -126,9 +127,6 @@ RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They a
 | [CVE-2026-85625](https://access.redhat.com/security/cve/CVE-2026-85625) | Important | 8.1 | 2026-09-04 | sift: sift 17.1.3 Prototype Pollution Remote Code Execution via $where | automation-platform-ui (Fix deferred) |
 | [CVE-2026-22029](https://access.redhat.com/security/cve/CVE-2026-22029) | Important | 8.0 | 2026-01-10 | react-router: React Router vulnerable to XSS via Open Redirects | aoc-azure-aap-installer (Affected) |
 | [CVE-2026-8643](https://access.redhat.com/security/cve/CVE-2026-8643) | Important | 8.0 | 2026-05-27 | python-pip: Path traversal via malicious entry point name in pip wheel installation allows arbitrary file overwrite | automation-dashboard (Affected) |
-| [CVE-2026-113722](https://access.redhat.com/security/cve/CVE-2026-113722) | Important | 7.8 | 2026-10-20 | virtualenv: arbitrary code execution via improperly quoted interpreter paths in script launchers | python-virtualenv, python3.12-virtualenv (Affected) |
-| [CVE-2026-113723](https://access.redhat.com/security/cve/CVE-2026-113723) | Important | 7.8 | 2026-10-20 | virtualenv: Arbitrary code execution via malicious prompt text | python-virtualenv, python3.12-virtualenv (Affected) |
-| [CVE-2026-113725](https://access.redhat.com/security/cve/CVE-2026-113725) | Important | 7.8 | 2026-10-20 | virtualenv: arbitrary code execution via crafted environment name | python-virtualenv, python3.12-virtualenv (Affected) |
 | [CVE-2026-16493](https://access.redhat.com/security/cve/CVE-2026-16493) | Important | 7.8 | 2026-07-21 | ansible-core: argument injection in ansible-galaxy collection install via git clone (incomplete fix for CVE-2026-11332) | ansible-core (Affected) |
 | [CVE-2026-84475](https://access.redhat.com/security/cve/CVE-2026-84475) | Important | 7.7 | 2026-09-23 | automation-controller: InventorySource.source_vars lacks prevent_search, enabling zero-privilege cross-tenant extraction of inline inventory-plugin credentials via the credential_types FieldLookupBackend count-oracle | automation-controller (Affected) |
 | [CVE-2025-47913](https://access.redhat.com/security/cve/CVE-2025-47913) | Important | 7.5 | 2025-11-13 | golang.org/x/crypto/ssh/agent: SSH client panic due to unexpected SSH_AGENT_SUCCESS | flightctl (Affected) |
@@ -188,6 +186,7 @@ RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They a
 | [CVE-2026-42043](https://access.redhat.com/security/cve/CVE-2026-42043) | Important | 7.2 | 2026-04-24 | axios: NO_PROXY bypass via crafted URL | automation-dashboard (Affected) |
 | [CVE-2026-85475](https://access.redhat.com/security/cve/CVE-2026-85475) | Important | 7.2 | 2026-09-23 | automation-controller: rsyslog configuration injection via LOG_AGGREGATOR_* settings leads to remote code execution in the control-plane rsyslog component | automation-controller (Affected) |
 | [CVE-2026-112902](https://access.redhat.com/security/cve/CVE-2026-112902) | Important | 7.1 | 2026-10-20 | Pillow: Memory disclosure and segfault in libtiff encoder via crafted TIFF tags | automation-dashboard, python-pillow, python3.12-pillow, python3x-pillow (Fix deferred) |
+| [CVE-2026-119380](https://access.redhat.com/security/cve/CVE-2026-119380) | Important | 7.1 | 2026-12-15 | pulpcore: ORM filter injection in GroupUserViewSet allows authenticated sensitive-attribute disclosure via status-code oracle | python-pulpcore, python3.11-pulpcore, python3.12-pulpcore, python3x-pulpcore (Fix deferred) |
 | [CVE-2025-62718](https://access.redhat.com/security/cve/CVE-2025-62718) | Important | 7.0 | 2026-04-09 | axios: Server-Side Request Forgery and proxy bypass due to improper hostname normalization | automation-hub, automation-reports, gateway (Affected) |
 | [CVE-2026-44495](https://access.redhat.com/security/cve/CVE-2026-44495) | Important | 7.0 | 2026-06-11 | axios: Information disclosure due to prototype pollution vulnerability | automation-controller, automation-dashboard (Affected) |
 | [CVE-2026-111943](https://access.redhat.com/security/cve/CVE-2026-111943) | Important | 6.8 | 2026-10-20 | crypto/x509: Man-in-the-middle attacks via untrusted intermediate certificates | aoc-azure-aap-installer (Affected) |

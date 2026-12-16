@@ -62,6 +62,30 @@
       ]
     },
     {
+      "cve": "CVE-2026-151681",
+      "cvss3": 9.9,
+      "fixes": [],
+      "open": [
+        {
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-12-09",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "ansible-automation-platform/automation-portal-rhel9-operator: potential privilege escalation due to OLMv0 RBAC role aggregation",
+      "unversioned_open": []
+    },
+    {
       "cve": "CVE-2026-1615",
       "cvss3": 9.8,
       "fixes": [],
@@ -2133,66 +2157,6 @@
       ]
     },
     {
-      "cve": "CVE-2026-113722",
-      "cvss3": 7.8,
-      "fixes": [],
-      "open": [],
-      "public_date": "2026-10-20",
-      "severity": "Important",
-      "status": "Version not specified",
-      "summary": "virtualenv: arbitrary code execution via improperly quoted interpreter paths in script launchers",
-      "unversioned_open": [
-        {
-          "package": "python-virtualenv",
-          "state": "Affected"
-        },
-        {
-          "package": "python3.12-virtualenv",
-          "state": "Affected"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-113723",
-      "cvss3": 7.8,
-      "fixes": [],
-      "open": [],
-      "public_date": "2026-10-20",
-      "severity": "Important",
-      "status": "Version not specified",
-      "summary": "virtualenv: Arbitrary code execution via malicious prompt text",
-      "unversioned_open": [
-        {
-          "package": "python-virtualenv",
-          "state": "Affected"
-        },
-        {
-          "package": "python3.12-virtualenv",
-          "state": "Affected"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-113725",
-      "cvss3": 7.8,
-      "fixes": [],
-      "open": [],
-      "public_date": "2026-10-20",
-      "severity": "Important",
-      "status": "Version not specified",
-      "summary": "virtualenv: arbitrary code execution via crafted environment name",
-      "unversioned_open": [
-        {
-          "package": "python-virtualenv",
-          "state": "Affected"
-        },
-        {
-          "package": "python3.12-virtualenv",
-          "state": "Affected"
-        }
-      ]
-    },
-    {
       "cve": "CVE-2026-16493",
       "cvss3": 7.8,
       "fixes": [],
@@ -3380,6 +3344,34 @@
       ]
     },
     {
+      "cve": "CVE-2026-119380",
+      "cvss3": 7.1,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-15",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "pulpcore: ORM filter injection in GroupUserViewSet allows authenticated sensitive-attribute disclosure via status-code oracle",
+      "unversioned_open": [
+        {
+          "package": "python-pulpcore",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-pulpcore",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.12-pulpcore",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3x-pulpcore",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2025-62718",
       "cvss3": 7.0,
       "fixes": [],
@@ -3992,8 +3984,30 @@
       "tag": "2.4"
     }
   ],
-  "last_updated": "2026-12-15T20:23:00Z",
+  "last_updated": "2026-12-16T02:55:31Z",
   "open_issues": [
+    {
+      "cve": "CVE-2026-151681",
+      "cvss3": 9.9,
+      "open": [
+        {
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-12-09",
+      "severity": "Important",
+      "summary": "ansible-automation-platform/automation-portal-rhel9-operator: potential privilege escalation due to OLMv0 RBAC role aggregation",
+      "unversioned_open": []
+    },
     {
       "cve": "CVE-2026-124827",
       "cvss3": 8.8,
@@ -4512,6 +4526,32 @@
         {
           "package": "automation-platform-ui",
           "state": "Under investigation"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-119380",
+      "cvss3": 7.1,
+      "open": [],
+      "public_date": "2026-12-15",
+      "severity": "Important",
+      "summary": "pulpcore: ORM filter injection in GroupUserViewSet allows authenticated sensitive-attribute disclosure via status-code oracle",
+      "unversioned_open": [
+        {
+          "package": "python-pulpcore",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-pulpcore",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.12-pulpcore",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3x-pulpcore",
+          "state": "Fix deferred"
         }
       ]
     },

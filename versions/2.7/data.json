@@ -2,6 +2,41 @@
   "advisories": [
     {
       "advisories": [
+        "RHSA-2026:115963"
+      ],
+      "cves": [
+        {
+          "cve": "CVE-2026-113722",
+          "cvss3": 7.8,
+          "public_date": "2026-10-20",
+          "severity": "Important",
+          "summary": "virtualenv: arbitrary code execution via improperly quoted interpreter paths in script launchers"
+        },
+        {
+          "cve": "CVE-2026-113723",
+          "cvss3": 7.8,
+          "public_date": "2026-10-20",
+          "severity": "Important",
+          "summary": "virtualenv: Arbitrary code execution via malicious prompt text"
+        },
+        {
+          "cve": "CVE-2026-113725",
+          "cvss3": 7.8,
+          "public_date": "2026-10-20",
+          "severity": "Important",
+          "summary": "virtualenv: arbitrary code execution via crafted environment name"
+        }
+      ],
+      "release_date": "2026-12-15",
+      "severity_counts": [
+        {
+          "count": 3,
+          "severity": "Important"
+        }
+      ]
+    },
+    {
+      "advisories": [
         "RHSA-2026:109836"
       ],
       "cves": [
@@ -614,6 +649,34 @@
       ]
     },
     {
+      "cve": "CVE-2026-151681",
+      "cvss3": 9.9,
+      "fixes": [],
+      "open": [
+        {
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-operator",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-12-09",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "ansible-automation-platform/automation-portal-rhel9-operator: potential privilege escalation due to OLMv0 RBAC role aggregation",
+      "unversioned_open": []
+    },
+    {
       "cve": "CVE-2026-122299",
       "cvss3": 8.8,
       "fixes": [],
@@ -979,10 +1042,6 @@
         },
         {
           "package": "ansible-dev-tools",
-          "state": "Affected"
-        },
-        {
-          "package": "ansible-devspaces",
           "state": "Affected"
         },
         {
@@ -1446,6 +1505,22 @@
       "severity": "Important",
       "status": "Affected",
       "summary": "ansible-core: argument injection in ansible-galaxy role install leads to arbitrary code execution",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-142554",
+      "cvss3": 7.7,
+      "fixes": [],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-12-15",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pulpcore: Azure Domain storage credentials disclosed via Domain API",
       "unversioned_open": []
     },
     {
@@ -3776,6 +3851,39 @@
       "unversioned_open": []
     },
     {
+      "cve": "CVE-2026-119380",
+      "cvss3": 7.1,
+      "fixes": [],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-12-15",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pulpcore: ORM filter injection in GroupUserViewSet allows authenticated sensitive-attribute disclosure via status-code oracle",
+      "unversioned_open": [
+        {
+          "package": "python-pulpcore",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-pulpcore",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.12-pulpcore",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3x-pulpcore",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-71556",
       "cvss3": 7.1,
       "fixes": [],
@@ -4703,66 +4811,6 @@
       "unversioned_open": [
         {
           "package": "aoc-azure-aap-installer",
-          "state": "Affected"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-113722",
-      "cvss3": 7.8,
-      "fixes": [],
-      "open": [],
-      "public_date": "2026-10-20",
-      "severity": "Important",
-      "status": "Version not specified",
-      "summary": "virtualenv: arbitrary code execution via improperly quoted interpreter paths in script launchers",
-      "unversioned_open": [
-        {
-          "package": "python-virtualenv",
-          "state": "Affected"
-        },
-        {
-          "package": "python3.12-virtualenv",
-          "state": "Affected"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-113723",
-      "cvss3": 7.8,
-      "fixes": [],
-      "open": [],
-      "public_date": "2026-10-20",
-      "severity": "Important",
-      "status": "Version not specified",
-      "summary": "virtualenv: Arbitrary code execution via malicious prompt text",
-      "unversioned_open": [
-        {
-          "package": "python-virtualenv",
-          "state": "Affected"
-        },
-        {
-          "package": "python3.12-virtualenv",
-          "state": "Affected"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-113725",
-      "cvss3": 7.8,
-      "fixes": [],
-      "open": [],
-      "public_date": "2026-10-20",
-      "severity": "Important",
-      "status": "Version not specified",
-      "summary": "virtualenv: arbitrary code execution via crafted environment name",
-      "unversioned_open": [
-        {
-          "package": "python-virtualenv",
-          "state": "Affected"
-        },
-        {
-          "package": "python3.12-virtualenv",
           "state": "Affected"
         }
       ]
@@ -6536,14 +6584,14 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/controller-rhel9/69fb1e31d5ea7ba39df68f2e",
       "counts": {
         "Critical": 0,
-        "Important": 8,
-        "Low": 4,
-        "Moderate": 13
+        "Important": 6,
+        "Low": 1,
+        "Moderate": 4
       },
-      "created": "2026-12-07",
+      "created": "2026-12-16",
       "name": "controller",
       "repository": "ansible-automation-platform-27/controller-rhel9",
-      "tag": "4.8.15"
+      "tag": "4.8.16"
     },
     {
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/de-minimal-rhel9/69fb1e4014ce65b274ed40df",
@@ -6553,7 +6601,7 @@
         "Low": 0,
         "Moderate": 0
       },
-      "created": "2026-12-07",
+      "created": "2026-12-16",
       "name": "de-minimal",
       "repository": "ansible-automation-platform-27/de-minimal-rhel9",
       "tag": "1.3.2"
@@ -6566,7 +6614,7 @@
         "Low": 0,
         "Moderate": 0
       },
-      "created": "2026-12-07",
+      "created": "2026-12-16",
       "name": "de-supported",
       "repository": "ansible-automation-platform-27/de-supported-rhel9",
       "tag": "1.3.2"
@@ -6575,27 +6623,27 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/eda-controller-rhel9/69fb1e38334895d2d9c40caf",
       "counts": {
         "Critical": 0,
-        "Important": 2,
-        "Low": 4,
-        "Moderate": 13
+        "Important": 1,
+        "Low": 1,
+        "Moderate": 4
       },
-      "created": "2026-12-07",
+      "created": "2026-12-16",
       "name": "eda-controller",
       "repository": "ansible-automation-platform-27/eda-controller-rhel9",
-      "tag": "1.3.16"
+      "tag": "1.3.17"
     },
     {
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/eda-controller-ui-rhel9/69fb1e3999e6736b44831255",
       "counts": {
         "Critical": 0,
-        "Important": 6,
-        "Low": 4,
-        "Moderate": 16
+        "Important": 4,
+        "Low": 5,
+        "Moderate": 11
       },
-      "created": "2026-12-07",
+      "created": "2026-12-16",
       "name": "eda-controller-ui",
       "repository": "ansible-automation-platform-27/eda-controller-ui-rhel9",
-      "tag": "1.3.16"
+      "tag": "1.3.17"
     },
     {
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/ee-control-plane-rhel9/6a9a4ef17c1750c52ff90c27",
@@ -6605,7 +6653,7 @@
         "Low": 0,
         "Moderate": 0
       },
-      "created": "2026-12-07",
+      "created": "2026-12-16",
       "name": "ee-control-plane",
       "repository": "ansible-automation-platform-27/ee-control-plane-rhel9",
       "tag": "2.20"
@@ -6618,20 +6666,20 @@
         "Low": 0,
         "Moderate": 0
       },
-      "created": "2026-12-07",
+      "created": "2026-12-16",
       "name": "ee-supported",
       "repository": "ansible-automation-platform-27/ee-supported-rhel9",
-      "tag": "1.0.0-1796244940"
+      "tag": "1.0.0-1796931126"
     },
     {
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/gateway-proxy-rhel9/69fb1e3a621dc5685caf9da7",
       "counts": {
         "Critical": 0,
-        "Important": 2,
-        "Low": 4,
-        "Moderate": 13
+        "Important": 0,
+        "Low": 5,
+        "Moderate": 11
       },
-      "created": "2026-12-07",
+      "created": "2026-12-16",
       "name": "gateway-proxy",
       "repository": "ansible-automation-platform-27/gateway-proxy-rhel9",
       "tag": "2.7.0"
@@ -6640,11 +6688,11 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/gateway-rhel9/69fb1e39e4a1403f6ffd0731",
       "counts": {
         "Critical": 0,
-        "Important": 3,
-        "Low": 4,
-        "Moderate": 13
+        "Important": 2,
+        "Low": 1,
+        "Moderate": 0
       },
-      "created": "2026-12-07",
+      "created": "2026-12-16",
       "name": "gateway",
       "repository": "ansible-automation-platform-27/gateway-rhel9",
       "tag": "2.7.20261207"
@@ -6653,27 +6701,27 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/hub-rhel9/69fb1e3ab676d09c25c65df6",
       "counts": {
         "Critical": 0,
-        "Important": 2,
-        "Low": 4,
-        "Moderate": 13
+        "Important": 1,
+        "Low": 1,
+        "Moderate": 4
       },
-      "created": "2026-12-07",
+      "created": "2026-12-16",
       "name": "hub",
       "repository": "ansible-automation-platform-27/hub-rhel9",
-      "tag": "4.12.13"
+      "tag": "4.12.14"
     },
     {
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/hub-web-rhel9/69fb1e3b99e6736b44831264",
       "counts": {
         "Critical": 0,
-        "Important": 6,
-        "Low": 4,
-        "Moderate": 16
+        "Important": 7,
+        "Low": 5,
+        "Moderate": 13
       },
-      "created": "2026-12-07",
+      "created": "2026-12-16",
       "name": "hub-web",
       "repository": "ansible-automation-platform-27/hub-web-rhel9",
-      "tag": "4.12.13"
+      "tag": "4.12.14"
     },
     {
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/lightspeed-chatbot-rhel9/69fb1e27c63023ff07ea7b99",
@@ -6681,35 +6729,35 @@
         "Critical": 0,
         "Important": 18,
         "Low": 1,
-        "Moderate": 20
+        "Moderate": 24
       },
-      "created": "2026-12-07",
+      "created": "2026-12-16",
       "name": "lightspeed-chatbot",
       "repository": "ansible-automation-platform-27/lightspeed-chatbot-rhel9",
-      "tag": "2.7.20261207"
+      "tag": "2.7.20261208"
     },
     {
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/lightspeed-rhel9/69fb1e2823f7b641fc14c49b",
       "counts": {
         "Critical": 0,
-        "Important": 3,
-        "Low": 4,
-        "Moderate": 13
+        "Important": 2,
+        "Low": 1,
+        "Moderate": 0
       },
-      "created": "2026-12-07",
+      "created": "2026-12-16",
       "name": "lightspeed",
       "repository": "ansible-automation-platform-27/lightspeed-rhel9",
-      "tag": "2.7.20261207"
+      "tag": "2.7.20261207.1"
     },
     {
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/mcp-server-rhel9/69fb1e25da9731e5866b5a03",
       "counts": {
         "Critical": 0,
         "Important": 3,
-        "Low": 4,
-        "Moderate": 16
+        "Low": 5,
+        "Moderate": 12
       },
-      "created": "2026-12-07",
+      "created": "2026-12-16",
       "name": "mcp-server",
       "repository": "ansible-automation-platform-27/mcp-server-rhel9",
       "tag": "2.7.20260603.2"
@@ -6718,11 +6766,11 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/mcp-tools-rhel9/69fb1e2ad48b234d2b68757b",
       "counts": {
         "Critical": 0,
-        "Important": 3,
-        "Low": 4,
-        "Moderate": 16
+        "Important": 1,
+        "Low": 1,
+        "Moderate": 0
       },
-      "created": "2026-12-07",
+      "created": "2026-12-16",
       "name": "mcp-tools",
       "repository": "ansible-automation-platform-27/mcp-tools-rhel9",
       "tag": "2.7.20261111"
@@ -6731,11 +6779,11 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/metrics-service-rhel9/69fb1e3f99e6736b44831289",
       "counts": {
         "Critical": 0,
-        "Important": 3,
-        "Low": 4,
-        "Moderate": 13
+        "Important": 2,
+        "Low": 1,
+        "Moderate": 0
       },
-      "created": "2026-12-07",
+      "created": "2026-12-16",
       "name": "metrics-service",
       "repository": "ansible-automation-platform-27/metrics-service-rhel9",
       "tag": "2.7.20261207"
@@ -6748,7 +6796,7 @@
         "Low": 0,
         "Moderate": 0
       },
-      "created": "2026-12-07",
+      "created": "2026-12-16",
       "name": "platform-resource-runner",
       "repository": "ansible-automation-platform-27/platform-resource-runner-rhel9",
       "tag": "1.0.0"
@@ -6757,18 +6805,44 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/receptor-rhel9/69fb1e4245f6af701dad87f0",
       "counts": {
         "Critical": 0,
-        "Important": 3,
-        "Low": 4,
-        "Moderate": 13
+        "Important": 2,
+        "Low": 1,
+        "Moderate": 0
       },
-      "created": "2026-12-07",
+      "created": "2026-12-16",
       "name": "receptor",
       "repository": "ansible-automation-platform-27/receptor-rhel9",
       "tag": "v1.6.11"
     }
   ],
-  "last_updated": "2026-12-15T20:23:00Z",
+  "last_updated": "2026-12-16T02:55:31Z",
   "open_issues": [
+    {
+      "cve": "CVE-2026-151681",
+      "cvss3": 9.9,
+      "open": [
+        {
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-operator",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-12-09",
+      "severity": "Important",
+      "summary": "ansible-automation-platform/automation-portal-rhel9-operator: potential privilege escalation due to OLMv0 RBAC role aggregation",
+      "unversioned_open": []
+    },
     {
       "cve": "CVE-2026-124827",
       "cvss3": 8.8,
@@ -6866,10 +6940,6 @@
           "state": "Affected"
         },
         {
-          "package": "ansible-devspaces",
-          "state": "Affected"
-        },
-        {
           "package": "controller-operator",
           "state": "Affected"
         },
@@ -6921,6 +6991,20 @@
           "state": "Affected"
         }
       ]
+    },
+    {
+      "cve": "CVE-2026-142554",
+      "cvss3": 7.7,
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-12-15",
+      "severity": "Important",
+      "summary": "pulpcore: Azure Domain storage credentials disclosed via Domain API",
+      "unversioned_open": []
     },
     {
       "cve": "CVE-2026-119192",
@@ -7317,6 +7401,37 @@
         {
           "package": "automation-platform-ui",
           "state": "Under investigation"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-119380",
+      "cvss3": 7.1,
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-12-15",
+      "severity": "Important",
+      "summary": "pulpcore: ORM filter injection in GroupUserViewSet allows authenticated sensitive-attribute disclosure via status-code oracle",
+      "unversioned_open": [
+        {
+          "package": "python-pulpcore",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-pulpcore",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.12-pulpcore",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3x-pulpcore",
+          "state": "Fix deferred"
         }
       ]
     },
